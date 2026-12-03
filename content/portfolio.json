@@ -73,6 +73,18 @@
       "featured": false
     },
     {
+      "kind": "work",
+      "title": "Kick Kora",
+      "description": "Football talent media for discovering rising players, highlights, and stories.",
+      "image": "",
+      "alt": "",
+      "tags": "Football · Talent media · Web",
+      "link": "https://kickkora.vercel.app/",
+      "software": "ps",
+      "placeholder": "Kick Kora",
+      "featured": false
+    },
+    {
       "kind": "design",
       "title": "La Soirée Showbuzz, event poster",
       "description": "",
