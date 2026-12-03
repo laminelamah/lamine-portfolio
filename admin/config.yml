@@ -1,0 +1,64 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: assets/uploads
+public_folder: /assets/uploads
+
+collections:
+  - name: portfolio
+    label: Portfolio
+    files:
+      - name: entries
+        label: Projects, apps & websites
+        file: content/portfolio.json
+        fields:
+          - label: Portfolio entries
+            name: entries
+            widget: list
+            summary: "{{fields.title}} — {{fields.kind}}"
+            fields:
+              - label: Type
+                name: kind
+                widget: select
+                options:
+                  - { label: Apps & websites, value: work }
+                  - { label: Design work, value: design }
+              - label: Title
+                name: title
+                widget: string
+              - label: Description
+                name: description
+                widget: text
+                required: false
+              - label: Image
+                name: image
+                widget: image
+                required: false
+              - label: Image description (alt text)
+                name: alt
+                widget: string
+                required: false
+              - label: Tags or tools
+                name: tags
+                widget: string
+                required: false
+              - label: Website or app URL
+                name: link
+                widget: string
+                required: false
+              - label: Design software filter
+                name: software
+                widget: select
+                options:
+                  - { label: Photoshop, value: ps }
+                  - { label: Illustrator, value: ai }
+                default: ps
+              - label: Placeholder text (when there is no image)
+                name: placeholder
+                widget: string
+                required: false
+              - label: Featured card
+                name: featured
+                widget: boolean
+                default: false
